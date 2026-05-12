@@ -38,5 +38,4 @@ Dies macht das System extrem erweiterbar – Features wie UV-Index-Anzeigen oder
 
 **Entwickelt von Pascal Pairan**  
 _Präzision im Design. Leidenschaft im Code._
-# Sky-Pulse-Weather-App
-# SkyPulse-Weather-App
+
